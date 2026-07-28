@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://father-giovanni-zevola.thechristianintegrity.com/sitemap-index.xml
